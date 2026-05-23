@@ -1,0 +1,10 @@
+langchain==0.3.25
+langchain-openai==0.3.19
+langchain-community==0.3.24
+langchain-chroma
+chromadb==0.6.3
+openai==1.82.1
+streamlit==1.45.1
+pypdf==5.4.0
+python-dotenv==1.1.0
+tiktoken==0.9.0
